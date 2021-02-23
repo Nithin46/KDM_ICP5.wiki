@@ -1,5 +1,8 @@
 In this assignment, I have learned how to find out the top 10 TF-IDF words for the given data and performed the same operation with the lemmatized input and N-gram based input. Along with that, I had written a program to find the W2V similar words for the top 10 TF-IDF words. 
 
+### Challenges: 
+Initially, I had faced an issue with transforming the file data to others. Later I have modified the code and able to get the desired output.
+
 
 ### [Google Colab](https://colab.research.google.com/drive/1J2JxqQXsPeMzn8VRbS3-PFlowxGnYOqU#scrollTo=g9WuVi18CEYY)
 
